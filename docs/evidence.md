@@ -27,7 +27,7 @@ Fifteen coordinates match the best classical texture descriptor (Haralick, 48 fe
 
 ## What to know
 
-- **Rare classes.** Carinthia's Particle class has 55 images against 4,008 normal ones. Recall is high (≈ 0.99) but precision is around 0.55: some normal images get flagged as particles. Expect to tune thresholds for rare defects.
+- **Rare classes.** Pooling one held-out prediction per image across the five Carinthia folds gives 46 true particle flags, 59 normal images flagged as particles and nine missed particles. Recall is 46/55 (83.6%) and precision is 46/105 (43.8%). The earlier figures of roughly 99% recall and 55% precision came from an eleven-coordinate bootstrap analysis scored on the fitting images. Both the features and the evaluation changed. [Inspect the confusion matrix](https://parallaxmetrology.com/semiconductor_research.html#particle-check) or [download all 4,579 predictions](https://parallaxmetrology.com/assets/semiconductor/carinthia-held-out.csv).
 - **Two Carinthia classes are excluded** (8 and 4 images). The dataset has six classes; the benchmark uses four.
 - **WM-811K** (9 classes including "none", heavily imbalanced) reaches 0.63–0.75 balanced accuracy in earlier runs: well above chance (0.11), well below MixedWM38. Not reproduced here; its distribution terms are unclear.
 - **Same extractor, separate probes.** "Transfer across modalities" means the coordinates are frozen across SEM, wafer maps and simulated aerial images; a classifier is still fit per dataset.

@@ -13,6 +13,8 @@ On public benchmarks, a simple classifier on these 15 numbers matches the best c
 
 Both are reproducible from the public downloads with the scripts in [`benchmarks/`](benchmarks/). Details, caveats and the rare-class story are in [docs/evidence.md](docs/evidence.md).
 
+[Review the flagged scans](https://parallaxmetrology.com/semiconductor_pm.html). On the held-out Carinthia predictions, the classifier caught 46 of 55 particle images (83.6% recall). Only 46 of its 105 particle flags matched the label (43.8% precision).
+
 ## Install
 
 ```bash
